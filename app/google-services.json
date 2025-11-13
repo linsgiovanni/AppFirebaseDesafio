@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "217596014390",
+    "project_id": "desafio-2o-bimestre",
+    "storage_bucket": "desafio-2o-bimestre.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217596014390:android:26eff09d2d44e094a30d97",
+        "android_client_info": {
+          "package_name": "br.unisanta.appfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk2a6cicTlpouZxG3tMQa_vvtH4ov0I10"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217596014390:android:30e2c58671b600e6a30d97",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk2a6cicTlpouZxG3tMQa_vvtH4ov0I10"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
